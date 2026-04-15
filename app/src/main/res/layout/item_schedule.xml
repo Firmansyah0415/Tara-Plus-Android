@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/margin_medium"
+    android:layout_marginTop="@dimen/margin_medium"
+    app:strokeWidth="0dp"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:padding="@dimen/padding_medium"
+        android:gravity="center_vertical">
+
+        <!-- Kolom Kiri: Waktu, Judul, Lokasi -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Judul -->
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_large"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="Posyandu Balita Sehat" />
+
+            <!-- Waktu -->
+            <TextView
+                android:id="@+id/tv_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_small"
+                android:textSize="@dimen/text_size_small"
+                android:textColor="@color/text_secondary"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:drawablePadding="@dimen/padding_small"
+                app:drawableStartCompat="@drawable/ic_schedule"
+                tools:text="09:00 Wita" />
+
+            <!-- Lokasi -->
+            <TextView
+                android:id="@+id/tv_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margin_small"
+                android:textSize="@dimen/text_size_small"
+                android:textColor="@color/text_secondary"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:drawablePadding="@dimen/padding_small"
+                app:drawableStartCompat="@drawable/ic_location"
+                tools:text="Puskesmas Kecamatan" />
+        </LinearLayout>
+
+        <!-- Kolom Kanan: Tanggal -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/margin_large"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Bulan -->
+            <TextView
+                android:id="@+id/tv_month"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_large"
+                android:textColor="@color/text_secondary"
+                android:maxLines="1"
+                android:textStyle="bold"
+                android:ellipsize="end"
+                tools:text="Juli" />
+
+            <!-- Tanggal -->
+            <TextView
+                android:id="@+id/tv_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_xlarge"
+                android:textColor="@color/primary"
+                android:textStyle="bold"
+                tools:text="20" />
+
+            <!-- Tahun -->
+            <TextView
+                android:id="@+id/tv_year"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/text_size_large"
+                android:textColor="@color/text_secondary"
+                android:maxLines="1"
+                android:textStyle="bold"
+                android:ellipsize="end"
+                tools:text="2025" />
+
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

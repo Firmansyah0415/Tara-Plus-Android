@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#1678F2</color>
+    <color name="primary_dark">#1353A6</color>
+    <color name="primary_light">#4D9AF8</color>
+    <color name="on_primary">#072D5D</color>
+    <color name="on_primary_container">#F3F8FF</color>
+
+    <!-- Existing colors -->
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="tertiary">#2196F3</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#CCDAFF</color>
+    <color name="secondary_dark">#71788C</color>
+    <color name="secondary_light">#CCDAFF</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_black">#000000</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Other Colors -->
+    <color name="overlay">#80000000</color>
+
+    <!-- Category Colors -->
+    <color name="category_health">#E8F5E8</color>
+    <color name="category_recipe">#FFF3E0</color>
+    <color name="category_schedule">#E3F2FD</color>
+    <color name="category_herb">#F3E5F5</color>
+    <color name="category_posyandu">#E0F2F1</color>
+    <color name="category_help">#FFEBEE</color>
+
+    <!-- Surface Colors -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="surface_container">#FAFAFA</color>
+    <color name="surface_container_high">#FFFFFF</color>
+    <color name="surface_container_highest">#E8E8E8</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+
+    <!-- Outline Colors -->
+    <color name="outline">#E9E9E9</color>
+    <color name="outline_variant">#CAC4D0</color>
+
+    <!-- Error Colors -->
+    <color name="error_container">#F9DEDC</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#410E0B</color>
+
+    <!-- Success Colors -->
+    <color name="success_container">#E8F5E8</color>
+    <color name="on_success">#FFFFFF</color>
+    <color name="on_success_container">#1B5E20</color>
+
+    <!-- Warning Colors -->
+    <color name="warning_container">#FFF3E0</color>
+    <color name="on_warning">#FFFFFF</color>
+    <color name="on_warning_container">#E65100</color>
+
+    <!-- Info Colors -->
+    <color name="info_container">#E3F2FD</color>
+    <color name="on_info">#FFFFFF</color>
+    <color name="on_info_container">#0D47A1</color>
+
+    <!-- Divider -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+    <!-- Shadow -->
+    <color name="shadow">#40000000</color>
+
+    <!-- Scrim -->
+    <color name="scrim">#000000</color>
+
+    <!-- Inverse Colors -->
+    <color name="inverse_surface">#313033</color>
+    <color name="inverse_on_surface">#F4EFF4</color>
+    <color name="inverse_primary">#A0CFA4</color>
+
+    <!-- Status Colors for Consultation -->
+    <color name="status_pending_bg">#FFF3E0</color>
+    <color name="status_pending_text">#E65100</color>
+    <color name="status_active_bg">#E8F5E8</color>
+    <color name="status_active_text">#1B5E20</color>
+    <color name="status_completed_bg">#E3F2FD</color>
+    <color name="status_completed_text">#0D47A1</color>
+    <color name="status_cancelled_bg">#FFEBEE</color>
+    <color name="status_cancelled_text">#C62828</color>
+
+    <!-- Online Status -->
+    <color name="status_online">#4CAF50</color>
+    <color name="status_offline">#9E9E9E</color>
+
+    <!-- Schedule Type Colors -->
+    <color name="type_posyandu">#4CAF50</color>
+    <color name="type_health_check">#2196F3</color>
+    <color name="type_vaccination">#FF9800</color>
+    <color name="type_consultation">#9C27B0</color>
+    <color name="type_education">#607D8B</color>
+    <color name="type_other">#795548</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_surface_variant">#2C2C2C</color>
+    <color name="dark_surface_container">#1A1A1A</color>
+    <color name="dark_surface_container_high">#242424</color>
+    <color name="dark_surface_container_highest">#2E2E2E</color>
+    <color name="dark_on_surface">#E6E1E5</color>
+    <color name="dark_on_surface_variant">#CAC4D0</color>
+    <color name="dark_on_background">#E6E1E5</color>
+    <color name="dark_outline">#938F99</color>
+    <color name="dark_outline_variant">#49454F</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#B3B3B3</color>
+    <color name="dark_text_hint">#666666</color>
+
+    <!-- Bottom Navigation Color State -->
+    <color name="bottom_nav_selected">#1678F2</color>
+    <color name="bottom_nav_unselected">#757575</color>
+
+    <color name="gray_dark">#2E2E2E</color>
+    <color name="gray_light">#E6E1E5</color>
+
+    <!-- New colors for info card -->
+    <color name="info_background">#E3F2FD</color>
+    <color name="info_border">#BBDEFB</color>
+    <color name="info_schedule1">#47AEFE</color>
+    <color name="info_schedule2">#5D98FE</color>
+
+    <!-- Color bg item user message -->
+    <color name="color_user_message">#5D98FE</color>
+
+    <!-- Color FAB -->
+    <color name="fab">#CCDAFF</color>
+
+    <!-- Color BMI -->
+    <color name="bmi_primary">#1E88E5</color>
+    <color name="bmi_primary_variant">#6AB7FF</color>
+    <color name="bmi_background">#F5F7FA</color>
+    <color name="bmi_card_bg">#FFFFFF</color>
+    <color name="bmi_text_dark">#333333</color>
+    <color name="bmi_text_light">#FFFFFF</color>
+    <color name="bmi_input_bg">#F0F2F5</color>
+
+</resources>

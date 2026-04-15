@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- AppBar + Toolbar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            android:background="?attr/colorPrimary"
+            app:title="Detail Balita"
+            app:titleTextColor="@android:color/white"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="@color/text_white" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/primary"
+        android:visibility="gone" />
+
+    <!-- Konten scroll -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/padding_medium"
+            android:paddingBottom="60dp"
+            android:paddingHorizontal="@dimen/padding_medium">
+
+            <!-- Identitas Balita -->
+            <include
+                android:id="@+id/layout_balita_general_data"
+                layout="@layout/layout_balita_general_data"
+                android:visibility="visible"/>
+
+            <!-- Empty State -->
+            <include
+                android:id="@+id/layout_empty_state"
+                layout="@layout/layout_balita_empty_state"
+                android:visibility="gone" />
+
+            <!-- Card Pengukuran Terakhir -->
+            <include
+                android:id="@+id/layout_last_measurement"
+                layout="@layout/layout_balita_last_measurement"
+                android:visibility="visible" />
+
+            <!-- Card Pengukuran Pertama -->
+            <include
+                android:id="@+id/layout_first_measurement"
+                layout="@layout/layout_balita_first_measurement"
+                android:visibility="visible" />
+
+            <!-- Riwayat Pengukuran -->
+            <include
+                android:id="@+id/layout_measurement_history"
+                layout="@layout/layout_balita_measurement_history"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="schedule_card_width">550dp</dimen>
+
+    <dimen name="doctor_img_width">180dp</dimen>
+    <dimen name="doctor_img_height">200dp</dimen>
+
+    <dimen name="schedule_title_size">28sp</dimen>
+    <dimen name="schedule_desc_size">18sp</dimen>
+    <dimen name="schedule_meta_size">16sp</dimen>
+
+    <dimen name="schedule_card_padding">24dp</dimen>
+
+</resources>

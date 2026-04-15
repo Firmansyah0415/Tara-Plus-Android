@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Tara+</string>
+
+    <string name="belum_punya_akun">Belum punya akun?</string>
+    <string name="daftar_disini">Daftar disini</string>
+
+    <!-- String Gender -->
+    <string-array name="genders">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_consultation">Konsultasi</string>
+    <string name="nav_notification">Notifikasi</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="belum_ada_konsultasi">Belum ada konsultasi yang di buat</string>
+    <string name="tambah_konsultasi">Tambah konsultasi</string>
+    <string name="profile_image_description">profile image</string>
+    <string name="logout">Keluar</string>
+    <string name="info_about">Tara+ (Tara Plush) adalah aplikasi layanan kesehatan digital yang menyediakan berbagai fitur seperti skrining kesehatan, konsultasi, edukasi, cek gizi, bank data balita, dan resep bergizi. Aplikasi ini hadir untuk membantu masyarakat dalam mengakses informasi kesehatan dengan lebih mudah dan praktis.</string>
+</resources>

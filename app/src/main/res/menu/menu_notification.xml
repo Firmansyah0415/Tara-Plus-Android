@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_mark_all_read"
+        android:title="Tandai Semua Dibaca"
+        android:icon="@drawable/ic_notif_multiple"
+        app:iconTint="@color/white"
+        app:showAsAction="ifRoom" />
+
+</menu>

@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".ui.register.RegisterActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/imageViewLaughing"
+            android:layout_width="0dp"
+            android:layout_height="350dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/laughing" />
+
+        <ImageView
+            android:id="@+id/iVblur"
+            android:layout_width="0dp"
+            android:layout_height="350dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/blur_blue" />
+
+        <ImageView
+            android:id="@+id/ivLogoTara"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="@dimen/margin_large"
+            android:scaleType="centerCrop"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/logo_tara_plush" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            android:text="Hello!"
+            android:textColor="@color/white"
+            android:textSize="55sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@+id/textView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ivLogoTara"
+            app:layout_constraintVertical_bias="1.0" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            android:layout_marginBottom="32dp"
+            android:text="Selamat datang kembali"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_size_headline"
+            app:layout_constraintBottom_toTopOf="@+id/guidelineCenter"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guidelineCenter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_begin="300dp" />
+
+        <ImageView
+            android:id="@+id/IvBackgroudRounded"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/guidelineCenter"
+            app:srcCompat="@drawable/backgorund_top_rounded" />
+
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Buat Akun Baru"
+            android:textColor="@color/black"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/margin_extra_large"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            app:layout_constraintTop_toTopOf="@id/IvBackgroudRounded"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded" />
+
+        <TextView
+            android:id="@+id/tvLoginMessage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:text="Silahkan isi data diri anda"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_size_subtitle"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            app:layout_constraintTop_toBottomOf="@+id/tvLogin"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded" />
+
+        <!--Text Input-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            android:layout_marginTop="@dimen/margin_extra_large"
+            app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+            app:boxCornerRadiusBottomStart="@dimen/margin_small"
+            app:boxCornerRadiusTopEnd="@dimen/margin_small"
+            app:boxCornerRadiusTopStart="@dimen/margin_small"
+            app:boxStrokeColor="@color/primary"
+            app:boxBackgroundColor="@color/on_primary_container"
+            app:hintTextColor="@color/primary"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/tvLoginMessage">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Lengkap"
+                android:inputType="textPersonName"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_phone_number"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            android:layout_marginTop="@dimen/margin_mini"
+            app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+            app:boxCornerRadiusBottomStart="@dimen/margin_small"
+            app:boxCornerRadiusTopEnd="@dimen/margin_small"
+            app:boxCornerRadiusTopStart="@dimen/margin_small"
+            app:boxStrokeColor="@color/primary"
+            app:boxBackgroundColor="@color/on_primary_container"
+            app:counterEnabled="false"
+            app:hintTextColor="@color/primary"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/til_name"
+            app:startIconDrawable="@drawable/ic_phone">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_phone_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nomor Telepon"
+                android:inputType="phone|number"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:id="@+id/llDateAndGender"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            android:layout_marginTop="@dimen/margin_mini"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/til_phone_number"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_date_of_birth"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Tanggal Lahir"
+                android:layout_marginEnd="5dp"
+                app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+                app:boxCornerRadiusBottomStart="@dimen/margin_small"
+                app:boxCornerRadiusTopEnd="@dimen/margin_small"
+                app:boxCornerRadiusTopStart="@dimen/margin_small"
+                android:layout_weight="1"
+                app:startIconDrawable="@drawable/ic_edit_calendar"
+                app:boxStrokeColor="@color/primary"
+                app:boxBackgroundColor="@color/on_primary_container"
+                app:hintTextColor="@color/primary">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDateOfBirth"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:focusable="false"
+                    android:clickable="true" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_gender"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+                app:boxCornerRadiusBottomStart="@dimen/margin_small"
+                app:boxCornerRadiusTopEnd="@dimen/margin_small"
+                app:boxCornerRadiusTopStart="@dimen/margin_small"
+                android:layout_weight="1"
+                android:hint="Jenis Kelamin"
+                app:boxStrokeColor="@color/primary"
+                app:boxBackgroundColor="@color/on_primary_container"
+                app:hintTextColor="@color/primary"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/autoCompleteTextViewGender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_address"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+            app:boxCornerRadiusBottomStart="@dimen/margin_small"
+            app:boxCornerRadiusTopEnd="@dimen/margin_small"
+            app:boxCornerRadiusTopStart="@dimen/margin_small"
+            app:startIconDrawable="@drawable/ic_address"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/llDateAndGender"
+            app:boxStrokeColor="@color/primary"
+            app:boxBackgroundColor="@color/on_primary_container"
+            app:hintTextColor="@color/primary">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPostalAddress"
+                android:hint="Alamat"
+                android:maxLines="3" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_password"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+            app:boxCornerRadiusBottomStart="@dimen/margin_small"
+            app:boxCornerRadiusTopEnd="@dimen/margin_small"
+            app:boxCornerRadiusTopStart="@dimen/margin_small"
+            app:endIconMode="password_toggle"
+            app:boxStrokeColor="@color/primary"
+            app:boxBackgroundColor="@color/on_primary_container"
+            app:hintTextColor="@color/primary"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/til_address"
+            app:startIconDrawable="@drawable/ic_lock">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:maxLines="1" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_password_confirmation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            app:boxCornerRadiusBottomEnd="@dimen/margin_small"
+            app:boxCornerRadiusBottomStart="@dimen/margin_small"
+            app:boxCornerRadiusTopEnd="@dimen/margin_small"
+            app:boxCornerRadiusTopStart="@dimen/margin_small"
+            app:endIconMode="password_toggle"
+            app:boxStrokeColor="@color/primary"
+            app:boxBackgroundColor="@color/on_primary_container"
+            app:hintTextColor="@color/primary"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/til_password"
+            app:startIconDrawable="@drawable/ic_lock">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_password_confirmation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:maxLines="1" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_register"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:cornerRadius="8dp"
+            android:layout_marginHorizontal="@dimen/margin_extra_large"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:backgroundTint="@color/primary"
+            android:text="Daftar"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/til_password_confirmation" />
+
+        <LinearLayout
+            android:id="@+id/infoRegis"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/margin_large"
+            android:layout_marginBottom="140dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="@+id/IvBackgroudRounded"
+            app:layout_constraintEnd_toEndOf="@+id/IvBackgroudRounded"
+            app:layout_constraintStart_toStartOf="@+id/IvBackgroudRounded"
+            app:layout_constraintTop_toBottomOf="@id/btn_register">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sudah punya akun?"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_register"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="4dp"
+                android:text="Masuk"
+                android:textColor="@color/primary"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:visibility="gone"
+            android:indeterminateTint="@color/primary" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>
